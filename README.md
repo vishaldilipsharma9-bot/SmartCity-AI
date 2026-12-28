@@ -106,3 +106,25 @@ The complaint management module supports:
 ## 8. Project Objective
 
 The main objective of SmartCity AI is to provide a centralized digital platform that helps city administrators monitor urban services, manage civic issues, and make better decisions using organized information.
+## 9. Project Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](Screenshots/01-city-overview.webp)
+
+### 2. Traffic Monitoring
+![Traffic Monitoring](Screenshots/02-traffic-monitoring.webp)
+
+### 3. Air Quality Monitoring
+![Air Quality Monitoring](Screenshots/03-air-quality.webp)
+
+### 4. Waste Management
+![Waste Management](Screenshots/04-waste-management.webp)
+
+### 5. Civic Complaint Management
+![Civic Complaints](Screenshots/05-civic-complaints.webp)
+
+### 6. Live City Map
+![Live City Map](Screenshots/06-live-city-map.webp)
+
+### 7. Analytics and Reports
+![Analytics and Reports](Screenshots/07-city-analytics.webp)
